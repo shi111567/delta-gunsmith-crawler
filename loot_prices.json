@@ -1,201 +1,190 @@
 [
   {
     "name": "量子芯片",
-    "price": 2018.0,
+    "price": 1932.0,
     "unit": "万",
     "tier": "red",
-    "trend": "up",
-    "change_percent": 1.9,
+    "trend": "down",
+    "change_percent": -2.4,
     "desc": "实时行情",
     "slot_value": 1,
-    "updated_at": "2026-12-13 15:19"
+    "updated_at": "2026-12-14 16:41"
   },
   {
     "name": "非洲之心",
-    "price": 1335.3,
+    "price": 1373.5,
     "unit": "万",
     "tier": "red",
     "trend": "up",
-    "change_percent": 1.6,
+    "change_percent": 4.5,
     "desc": "实时行情",
     "slot_value": 1,
-    "updated_at": "2026-12-13 15:19"
+    "updated_at": "2026-12-14 16:41"
   },
   {
     "name": "复苏呼吸机",
-    "price": 493.7,
+    "price": 480.7,
     "unit": "万",
     "tier": "gold",
     "trend": "down",
-    "change_percent": -1.3,
+    "change_percent": -3.9,
     "desc": "实时行情",
     "slot_value": 1,
-    "updated_at": "2026-12-13 15:19"
+    "updated_at": "2026-12-14 16:41"
   },
   {
     "name": "金条",
-    "price": 272.9,
-    "unit": "万",
-    "tier": "gold",
-    "trend": "down",
-    "change_percent": -4.6,
-    "desc": "实时行情",
-    "slot_value": 1,
-    "updated_at": "2026-12-13 15:19"
-  },
-  {
-    "name": "战术头盔",
-    "price": 206.7,
+    "price": 293.5,
     "unit": "万",
     "tier": "gold",
     "trend": "up",
-    "change_percent": 4.4,
+    "change_percent": 2.6,
     "desc": "实时行情",
     "slot_value": 1,
-    "updated_at": "2026-12-13 15:19"
+    "updated_at": "2026-12-14 16:41"
+  },
+  {
+    "name": "战术头盔",
+    "price": 204.2,
+    "unit": "万",
+    "tier": "gold",
+    "trend": "up",
+    "change_percent": 3.1,
+    "desc": "实时行情",
+    "slot_value": 1,
+    "updated_at": "2026-12-14 16:41"
   },
   {
     "name": "飞秒激光器",
-    "price": 147.0,
+    "price": 158.2,
     "unit": "万",
     "tier": "gold",
-    "trend": "down",
-    "change_percent": -4.6,
+    "trend": "up",
+    "change_percent": 2.7,
     "desc": "实时行情",
     "slot_value": 1,
-    "updated_at": "2026-12-13 15:19"
+    "updated_at": "2026-12-14 16:41"
   },
   {
     "name": "精密电子元件",
-    "price": 143.7,
+    "price": 135.2,
+    "unit": "万",
+    "tier": "gold",
+    "trend": "down",
+    "change_percent": -4.8,
+    "desc": "实时行情",
+    "slot_value": 1,
+    "updated_at": "2026-12-14 16:41"
+  },
+  {
+    "name": "纳米修复凝胶",
+    "price": 126.5,
     "unit": "万",
     "tier": "gold",
     "trend": "up",
     "change_percent": 1.2,
     "desc": "实时行情",
     "slot_value": 1,
-    "updated_at": "2026-12-13 15:19"
-  },
-  {
-    "name": "纳米修复凝胶",
-    "price": 128.0,
-    "unit": "万",
-    "tier": "gold",
-    "trend": "up",
-    "change_percent": 2.4,
-    "desc": "实时行情",
-    "slot_value": 1,
-    "updated_at": "2026-12-13 15:19"
+    "updated_at": "2026-12-14 16:41"
   },
   {
     "name": "阵列服务器蓝图",
-    "price": 125.2,
+    "price": 124.2,
     "unit": "万",
     "tier": "gold",
     "trend": "up",
-    "change_percent": 4.3,
+    "change_percent": 3.5,
     "desc": "实时行情",
     "slot_value": 1,
-    "updated_at": "2026-12-13 15:19"
+    "updated_at": "2026-12-14 16:41"
   },
   {
     "name": "电子脚镣",
-    "price": 99.5,
+    "price": 105.3,
     "unit": "万",
     "tier": "gold",
-    "trend": "down",
-    "change_percent": -2.4,
-    "desc": "实时行情",
-    "slot_value": 1,
-    "updated_at": "2026-12-13 15:19"
-  },
-  {
-    "name": "异常清除药品",
-    "price": 91.9,
-    "unit": "万",
-    "tier": "purple",
     "trend": "up",
     "change_percent": 3.2,
     "desc": "实时行情",
     "slot_value": 1,
-    "updated_at": "2026-12-13 15:19"
+    "updated_at": "2026-12-14 16:41"
+  },
+  {
+    "name": "异常清除药品",
+    "price": 89.9,
+    "unit": "万",
+    "tier": "purple",
+    "trend": "up",
+    "change_percent": 1.0,
+    "desc": "实时行情",
+    "slot_value": 1,
+    "updated_at": "2026-12-14 16:41"
   },
   {
     "name": "加密硬盘",
-    "price": 63.9,
+    "price": 67.7,
     "unit": "万",
     "tier": "purple",
-    "trend": "down",
-    "change_percent": -1.8,
+    "trend": "up",
+    "change_percent": 4.1,
     "desc": "实时行情",
     "slot_value": 1,
-    "updated_at": "2026-12-13 15:19"
+    "updated_at": "2026-12-14 16:41"
   },
   {
     "name": "车载信号干扰器",
-    "price": 59.7,
+    "price": 58.6,
     "unit": "万",
     "tier": "purple",
-    "trend": "stable",
-    "change_percent": -0.4,
+    "trend": "down",
+    "change_percent": -2.3,
     "desc": "实时行情",
     "slot_value": 1,
-    "updated_at": "2026-12-13 15:19"
+    "updated_at": "2026-12-14 16:41"
   },
   {
     "name": "精密零件",
-    "price": 52.6,
+    "price": 52.9,
     "unit": "万",
     "tier": "purple",
-    "trend": "stable",
-    "change_percent": 0.6,
+    "trend": "up",
+    "change_percent": 1.2,
     "desc": "实时行情",
     "slot_value": 1,
-    "updated_at": "2026-12-13 15:19"
+    "updated_at": "2026-12-14 16:41"
   },
   {
     "name": "军用通讯仪",
-    "price": 48.7,
-    "unit": "万",
-    "tier": "blue",
-    "trend": "down",
-    "change_percent": -2.6,
-    "desc": "实时行情",
-    "slot_value": 1,
-    "updated_at": "2026-12-13 15:19"
-  },
-  {
-    "name": "军用炮弹",
-    "price": 46.1,
+    "price": 51.3,
     "unit": "万",
     "tier": "blue",
     "trend": "up",
-    "change_percent": 2.4,
+    "change_percent": 2.6,
     "desc": "实时行情",
     "slot_value": 1,
-    "updated_at": "2026-12-13 15:19"
+    "updated_at": "2026-12-14 16:41"
+  },
+  {
+    "name": "军用炮弹",
+    "price": 45.9,
+    "unit": "万",
+    "tier": "blue",
+    "trend": "up",
+    "change_percent": 1.9,
+    "desc": "实时行情",
+    "slot_value": 1,
+    "updated_at": "2026-12-14 16:41"
   },
   {
     "name": "碳纤维板",
-    "price": 41.3,
+    "price": 41.0,
     "unit": "万",
     "tier": "blue",
     "trend": "down",
-    "change_percent": -1.6,
+    "change_percent": -2.3,
     "desc": "实时行情",
     "slot_value": 1,
-    "updated_at": "2026-12-13 15:19"
-  },
-  {
-    "name": "航电模块",
-    "price": 38.5,
-    "unit": "万",
-    "tier": "blue",
-    "trend": "stable",
-    "change_percent": -0.3,
-    "desc": "实时行情",
-    "slot_value": 1,
-    "updated_at": "2026-12-13 15:19"
+    "updated_at": "2026-12-14 16:41"
   },
   {
     "name": "劳力士",
@@ -206,95 +195,95 @@
     "change_percent": -0.2,
     "desc": "实时行情",
     "slot_value": 1,
-    "updated_at": "2026-12-13 15:19"
+    "updated_at": "2026-12-14 16:41"
+  },
+  {
+    "name": "航电模块",
+    "price": 37.7,
+    "unit": "万",
+    "tier": "blue",
+    "trend": "down",
+    "change_percent": -2.4,
+    "desc": "实时行情",
+    "slot_value": 1,
+    "updated_at": "2026-12-14 16:41"
   },
   {
     "name": "留声机",
-    "price": 34.9,
-    "unit": "万",
-    "tier": "blue",
-    "trend": "stable",
-    "change_percent": -0.2,
-    "desc": "实时行情",
-    "slot_value": 1,
-    "updated_at": "2026-12-13 15:19"
-  },
-  {
-    "name": "显卡",
-    "price": 28.3,
+    "price": 35.7,
     "unit": "万",
     "tier": "blue",
     "trend": "up",
-    "change_percent": 1.2,
+    "change_percent": 1.9,
     "desc": "实时行情",
     "slot_value": 1,
-    "updated_at": "2026-12-13 15:19"
+    "updated_at": "2026-12-14 16:41"
+  },
+  {
+    "name": "显卡",
+    "price": 27.5,
+    "unit": "万",
+    "tier": "blue",
+    "trend": "down",
+    "change_percent": -1.7,
+    "desc": "实时行情",
+    "slot_value": 1,
+    "updated_at": "2026-12-14 16:41"
   },
   {
     "name": "笔记本电脑",
-    "price": 20.9,
-    "unit": "万",
-    "tier": "blue",
-    "trend": "down",
-    "change_percent": -4.9,
-    "desc": "实时行情",
-    "slot_value": 1,
-    "updated_at": "2026-12-13 15:19"
-  },
-  {
-    "name": "数码相机",
-    "price": 14.5,
-    "unit": "万",
-    "tier": "blue",
-    "trend": "down",
-    "change_percent": -3.3,
-    "desc": "实时行情",
-    "slot_value": 1,
-    "updated_at": "2026-12-13 15:19"
-  },
-  {
-    "name": "设计图纸",
-    "price": 12.0,
+    "price": 21.9,
     "unit": "万",
     "tier": "blue",
     "trend": "stable",
-    "change_percent": -0.3,
+    "change_percent": -0.6,
     "desc": "实时行情",
     "slot_value": 1,
-    "updated_at": "2026-12-13 15:19"
+    "updated_at": "2026-12-14 16:41"
+  },
+  {
+    "name": "数码相机",
+    "price": 15.5,
+    "unit": "万",
+    "tier": "blue",
+    "trend": "up",
+    "change_percent": 3.6,
+    "desc": "实时行情",
+    "slot_value": 1,
+    "updated_at": "2026-12-14 16:41"
+  },
+  {
+    "name": "设计图纸",
+    "price": 12.2,
+    "unit": "万",
+    "tier": "blue",
+    "trend": "up",
+    "change_percent": 1.3,
+    "desc": "实时行情",
+    "slot_value": 1,
+    "updated_at": "2026-12-14 16:41"
   },
   {
     "name": "金蛋(9x39)",
     "price": 2.0,
     "unit": "万",
     "tier": "blue",
-    "trend": "stable",
-    "change_percent": 0.3,
+    "trend": "down",
+    "change_percent": -1.1,
     "desc": "实时行情",
     "slot_value": 1,
-    "updated_at": "2026-12-13 15:19"
-  },
-  {
-    "name": "低级燃料",
-    "price": 1.6,
-    "unit": "万",
-    "tier": "blue",
-    "trend": "up",
-    "change_percent": 4.8,
-    "desc": "实时行情",
-    "slot_value": 1,
-    "updated_at": "2026-12-13 15:19"
+    "updated_at": "2026-12-14 16:41"
   },
   {
     "name": "军用罐头",
     "price": 1.5,
     "unit": "万",
     "tier": "blue",
-    "trend": "up",
-    "change_percent": 3.1,
+    "trend": "down",
+    "change_percent": -2.6,
     "desc": "实时行情",
     "slot_value": 1,
-    "updated_at": "2026-12-13 15:19"
+    "updated_at": "2026-12-14 16:41"
   },
   {
     "name": "高精数显卡尺",
@@ -302,9 +291,20 @@
     "unit": "万",
     "tier": "blue",
     "trend": "stable",
-    "change_percent": 0.5,
+    "change_percent": -0.2,
     "desc": "实时行情",
     "slot_value": 1,
-    "updated_at": "2026-12-13 15:19"
+    "updated_at": "2026-12-14 16:41"
+  },
+  {
+    "name": "低级燃料",
+    "price": 1.4,
+    "unit": "万",
+    "tier": "blue",
+    "trend": "down",
+    "change_percent": -4.4,
+    "desc": "实时行情",
+    "slot_value": 1,
+    "updated_at": "2026-12-14 16:41"
   }
 ]
